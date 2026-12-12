@@ -4,6 +4,14 @@ Tiny MySQL exercise: a `songs` table (`ID`, `Artist`, `Title`) with three
 seed rows, plus practice queries. No application code — the database is the
 deliverable.
 
+## What the assignment was
+
+Introductory SQL coursework (the dump's database is `db_level2_opdr1`):
+create a `songs` table, insert rows, then UPDATE/SELECT/DELETE
+exercises — including selecting a random song and deleting by artist —
+recorded in the original `SQL codes used.txt`. No application code;
+the database itself is the deliverable.
+
 ## Stack after modernization
 
 - MySQL 8.0 via `docker-compose.yml` (project `B1`, service `mysql`,
