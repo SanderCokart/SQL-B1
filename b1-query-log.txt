@@ -1,0 +1,22 @@
+B1 query log - 2026-12-12T17:35:06.0503246+01:00
+runner pwsh 7.7.1
+target: mysql container (project b1) db=db_level2_opdr1
+
+=== queries.sql ===
+mysql: [Warning] Using a password on the command line interface can be insecure.
+ID	Artist	Title
+1	testartist	testtitle
+2	Allan Rayman	Sweetheart
+3	Drivvin	Airless
+ID	Artist	Title
+1	testartist	testtitle
+
+=== songs.sql import status ===
+songs.sql already imported this session via docker-entrypoint-initdb.d (songs rows=3) - re-run skipped to avoid duplicate CREATE/INSERT errors
+
+=== final SELECT * FROM songs ===
+mysql: [Warning] Using a password on the command line interface can be insecure.
+ID	Artist	Title
+1	testartist	testtitle
+2	Allan Rayman	Sweetheart
+3	Drivvin	Airless
